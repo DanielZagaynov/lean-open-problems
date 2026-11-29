@@ -12,7 +12,9 @@ was submitted.
 
 A submission is checked by the project only after the formal statement it refers to has been merged
 there. "Awaiting" below means: accepted by the checker locally, pull request open, waiting for the
-statement to be merged and for the project's own check.
+statement to be merged and for the project's own check. "Accepted and merged" means the project's
+checker accepted the proof and the project merged it; the project then reviews separately that the
+formal statement matches its source.
 
 ## Erdős problems
 
@@ -30,7 +32,7 @@ open-ended questions behind them (determine the exact value, find the asymptotic
 
 | Problem | Posed by | Result | Status | Submission |
 |---|---|---|---|---|
-| [`oeis-a332843`](proofs/oeis-a332843.lean): sums of three decimal substrings | Angelini and Duff, OEIS A332843 | Proof | Awaiting | [#69645](https://github.com/lefttosolve2/open-math-agents/pull/69645) |
+| [`oeis-a332843`](proofs/oeis-a332843.lean): sums of three decimal substrings | Angelini and Duff, OEIS A332843 | Proof | **Accepted and merged, 29 Nov 2026** ([file in the project](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/oeis-a332843.lean)) | [#69645](https://github.com/lefttosolve2/open-math-agents/pull/69645) |
 | [`oeis-a332956`](proofs/oeis-a332956.lean): symmetrical Zumkeller numbers | Ianakiev, OEIS A332956 | Disproof by counterexample | Awaiting | [#73358](https://github.com/lefttosolve2/open-math-agents/pull/73358) |
 | [`oeis-a157616`](proofs/oeis-a157616.lean): longest alternating walk on an n x n board | David Wilson, OEIS A157616 | Proof | Awaiting | [#77397](https://github.com/lefttosolve2/open-math-agents/pull/77397) |
 | [`oeis-a209554`](proofs/oeis-a209554.lean): binary distance property S_k | Shevelev (2012), OEIS A209554 | Proof | Awaiting | [#76908](https://github.com/lefttosolve2/open-math-agents/pull/76908) |

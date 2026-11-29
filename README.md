@@ -1,19 +1,59 @@
 # Lean proofs of open conjectures
 
-Machine-checked Lean 4 proofs and disproofs of conjectures that had no recorded solution.
+Machine-checked Lean 4 proofs and disproofs of conjectures and open questions.
 Each one was submitted to [Left to Solve](https://github.com/lefttosolve2/open-math-agents), a public
 project where a result counts only if the Lean kernel accepts a complete proof: no `sorry`, no
 `native_decide`, and no axioms beyond `propext`, `Classical.choice` and `Quot.sound`.
 
-| Problem | Result | Status | Submission |
-|---|---|---|---|
-| [`oeis-a332843`](proofs/oeis-a332843.lean): OEIS A332843 (Angelini and Duff) | Proof | Submitted 29 Nov 2026; awaiting the project's check | [#69645](https://github.com/lefttosolve2/open-math-agents/pull/69645) |
-| [`oeis-a332956`](proofs/oeis-a332956.lean): OEIS A332956 (Ianakiev) | Disproof by explicit counterexample | Submitted 29 Nov 2026; awaiting the project's check | [#73358](https://github.com/lefttosolve2/open-math-agents/pull/73358) |
+Every file here was accepted by the project's own checker (linter, compilation, axiom audit) before it
+was submitted.
+
+## Status
 
 A submission is checked by the project only after the formal statement it refers to has been merged
-there, so "awaiting" means the proof passed the project's checker locally and is in the queue.
+there. "Awaiting" below means: accepted by the checker locally, pull request open, waiting for the
+statement to be merged and for the project's own check.
 
-## What each one says
+## Conjectures and open questions with no recorded proof
+
+| Problem | Posed by | Result | Status | Submission |
+|---|---|---|---|---|
+| [`oeis-a332843`](proofs/oeis-a332843.lean): sums of three decimal substrings | Angelini and Duff, OEIS A332843 | Proof | Awaiting | [#69645](https://github.com/lefttosolve2/open-math-agents/pull/69645) |
+| [`oeis-a332956`](proofs/oeis-a332956.lean): symmetrical Zumkeller numbers | Ianakiev, OEIS A332956 | Disproof by counterexample | Awaiting | [#73358](https://github.com/lefttosolve2/open-math-agents/pull/73358) |
+| [`oeis-a157616`](proofs/oeis-a157616.lean): longest alternating walk on an n x n board | David Wilson, OEIS A157616 | Proof | Awaiting | [#77397](https://github.com/lefttosolve2/open-math-agents/pull/77397) |
+| [`oeis-a209554`](proofs/oeis-a209554.lean): binary distance property S_k | Shevelev (2012), OEIS A209554 | Proof | Awaiting | [#76908](https://github.com/lefttosolve2/open-math-agents/pull/76908) |
+| [`oeis-a177960`](proofs/oeis-a177960.lean): Pascal's triangle mod 2 against m-nomial triangles | Shevelev (2010), OEIS A177960 | Proof | Awaiting | [#74470](https://github.com/lefttosolve2/open-math-agents/pull/74470) |
+| [`oeis-a085057`](proofs/oeis-a085057.lean): integer quotients of two halves of 1..2n | Don Reble (2003), OEIS A085057 | Proof | Awaiting | [#76925](https://github.com/lefttosolve2/open-math-agents/pull/76925) |
+| [`oeis-a093894`](proofs/oeis-a093894.lean): composites with no prime sum of divisors | Kalman (2004), OEIS A093894 | Proof | Awaiting | [#75303](https://github.com/lefttosolve2/open-math-agents/pull/75303) |
+| [`oeis-a359416`](proofs/oeis-a359416.lean): a greedy sequence is a permutation of the positive integers | Sycamore (2022), OEIS A359416 | Proof | Awaiting | [#76209](https://github.com/lefttosolve2/open-math-agents/pull/76209) |
+| [`oeis-a290078`](proofs/oeis-a290078.lean): record values of a bit-reversal ratio | OEIS A290078 | Proof | Awaiting | [#75635](https://github.com/lefttosolve2/open-math-agents/pull/75635) |
+| [`mo-35221`](proofs/mo-35221.lean): order statistics of a finite group and 1-isomorphism | MathOverflow 35221 | Disproof by counterexample | Awaiting | [#75528](https://github.com/lefttosolve2/open-math-agents/pull/75528) |
+| [`mo-492198`](proofs/mo-492198.lean): unit index of CM fields | Maarefparvar, MathOverflow 492198 | Disproof by counterexample | Awaiting | [#76882](https://github.com/lefttosolve2/open-math-agents/pull/76882) |
+| [`mo-359928`](proofs/mo-359928.lean): maximal partite edge sets of a hypergraph | van der Zypen, MathOverflow 359928 | Disproof by counterexample | Awaiting | [#74434](https://github.com/lefttosolve2/open-math-agents/pull/74434) |
+| [`mo-120324`](proofs/mo-120324.lean): a q-series identity related to mock modular forms | MathOverflow 120324 | Proof | Awaiting | [#75293](https://github.com/lefttosolve2/open-math-agents/pull/75293) |
+| [`mo-405962`](proofs/mo-405962.lean): cycle covers that never produce a Hamilton cycle | MathOverflow 405962 | Proof (7-vertex example) | Awaiting | [#75259](https://github.com/lefttosolve2/open-math-agents/pull/75259) |
+| [`mo-333839`](proofs/mo-333839.lean): a primality test for 4*3^n - 1 | Pedja, MathOverflow 333839 | Proof | Awaiting | [#74483](https://github.com/lefttosolve2/open-math-agents/pull/74483) |
+| [`mo-191824`](proofs/mo-191824.lean): coefficients of a Fibonacci product | MathOverflow 191824 | Proof | Awaiting | [#74493](https://github.com/lefttosolve2/open-math-agents/pull/74493) |
+| [`mo-504147`](proofs/mo-504147.lean): digit-disjoint factorizations are unbounded | Recaman Santos, MathOverflow 504147 | Proof | Awaiting | [#74498](https://github.com/lefttosolve2/open-math-agents/pull/74498) |
+
+Notes on three of these, so nothing is overstated: for `mo-333839` the asker wrote that he had a proof
+but never posted one; for `mo-504147` a comment under the question sketches the same construction; and
+`mo-191824` is an unanswered question with an elementary answer.
+
+## First formal proofs of statements whose mathematics was already known
+
+These are formalizations. The source still words each one as a conjecture or an open question, but the
+result is in the literature, follows from a classical theorem, or is conditional.
+
+| Problem | Source | What is known | Status | Submission |
+|---|---|---|---|---|
+| [`oeis-a187679`](proofs/oeis-a187679.lean): fewest strokes through an n x n grid of dots is 2n - 2 | Sloane, OEIS A187679 | Proved by Keszegh (2013) | Awaiting | [#74823](https://github.com/lefttosolve2/open-math-agents/pull/74823) |
+| [`oeis-a163951`](proofs/oeis-a163951.lean): self-maps whose iterates stabilise number (n+1)^(n-1) | Alves, OEIS A163951 | Equivalent to Cayley's formula for rooted forests | Awaiting | [#75282](https://github.com/lefttosolve2/open-math-agents/pull/75282) |
+| [`mo-45330`](proofs/mo-45330.lean): orthogonal representations against orthogonal matrix representations | MathOverflow 45330 | Counterexample to the question as worded; the intended form was settled by Scarpa and Severini (2011) | Awaiting | [#74814](https://github.com/lefttosolve2/open-math-agents/pull/74814) |
+| [`oeis-a119347`](proofs/oeis-a119347.lean): records of the number of divisor-subset sums | Noe and Eldar, OEIS A119347 | A conditional statement: it assumes Coleman's conjecture on highly abundant numbers | Awaiting | [#75536](https://github.com/lefttosolve2/open-math-agents/pull/75536) |
+| [`oeis-a381054`](proofs/oeis-a381054.lean): a least-multiplier sequence separates primes from composites | Baloui, OEIS A381054 | The entry says this case is answered, without giving a proof | Awaiting | [#77424](https://github.com/lefttosolve2/open-math-agents/pull/77424) |
+
+## A few of them in more detail
 
 ### OEIS A332843: sums of three decimal substrings
 
@@ -22,10 +62,38 @@ there, so "awaiting" means the proof passed the project's checker locally and is
 least two of `a`, `b`, `c` are equal.
 
 **Proof idea.** Apart from `n` itself, every such block is at most `n / 10`, with one exception: the
-block made of all digits after the leading one, `n mod 10^w` where `10^w ≤ n < 10^(w+1)`. Three distinct
+block made of all digits after the leading one, `n mod 10^w` where `10^w <= n < 10^(w+1)`. Three distinct
 summands can use that block at most once. If they do, the other two must add up to the leading part
 `n - (n mod 10^w)`, which is at least `10^w`, but together they are at most `n / 5 < 10^w`. If they do
 not, the sum is at most `3n / 10 < n`. Either way the three summands cannot be distinct.
+
+### OEIS A157616: the longest alternating walk on a chessboard
+
+**Conjecture (David Wilson).** Start in a corner of an `n x n` board and walk one square at a time, never
+revisiting a square and always alternating between a vertical and a horizontal move. The longest such
+walk visits `n^2 - n + 2` squares when `n` is even and `n^2 - 2n + 3` squares when `n > 1` is odd.
+
+The file proves the upper bound and gives the construction for every `n`.
+
+### OEIS A209554: a binary distance property
+
+**Conjecture (Shevelev, 2012).** For `k >= 2`, an odd number `n > 3` has the property that every smaller
+`m` whose binary expansion differs from that of `n` in between 2 and `k` places has some number strictly
+between `m` and `n` at the same distance from `m`, exactly when `n` leaves remainder 1 on division by
+`2^(2k-1)`. Only the case `k = 2` was known.
+
+### MathOverflow 35221: counting orders does not determine a group up to 1-isomorphism
+
+For a finite group record, for every pair `(d1, d2)`, how many elements have order `d1` and are `d2`-th
+powers. The question asked whether an abelian group `G` and a group `H` with the same record must admit
+a bijection that restricts to an isomorphism on every cyclic subgroup. The file gives a counterexample
+of order 64: `G = Z4 x Z4 x Z2 x Z2` and a non-abelian `H` of exponent 4 in which one element has 24
+square roots, while no element of `G` has more than 16.
+
+### MathOverflow 492198: the unit index of a CM field
+
+The question asked whether a CM field whose maximal real subfield has a unit of norm -1 must have unit
+index 1. The file gives a counterexample built on the totally real cubic field of discriminant 257.
 
 ### OEIS A332956: symmetrical Zumkeller numbers
 

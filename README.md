@@ -86,7 +86,7 @@ formalizes. "Pending" means the prover's report has not arrived yet.
 
 | Problem | Result | Classification | Status | Submission |
 |---|---|---|---|---|
-| [`arxiv-2011.10422`](proofs/arxiv-2011.10422.lean): An abstract conjecture implying the Crouzeix conjecture | Proof | Known or minor result (formalization) | Awaiting | [#88182](https://github.com/lefttosolve2/open-math-agents/pull/88182) |
+| [`arxiv-2011.10422`](proofs/arxiv-2011.10422.lean): An abstract conjecture implying the Crouzeix conjecture | Proof | Known or minor result (formalization) | **Accepted and merged, 29 Nov 2026** ([file in the project](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/arxiv-2011.10422.lean)) | [#88182](https://github.com/lefttosolve2/open-math-agents/pull/88182) |
 | [`arxiv-2406.02440`](proofs/arxiv-2406.02440.lean) | Proof | Known or minor result (formalization) | Awaiting | [#112184](https://github.com/lefttosolve2/open-math-agents/pull/112184) |
 | [`arxiv-2601.03437`](proofs/arxiv-2601.03437.lean): Colmenarejo–Mayers completeness conjecture for the quantum k-Bruhat order | Disproof | Known or minor result (formalization) | Awaiting | [#116726](https://github.com/lefttosolve2/open-math-agents/pull/116726) |
 | [`mo-101234`](proofs/mo-101234.lean) | Proof | Known or minor result (formalization) | Awaiting | [#85429](https://github.com/lefttosolve2/open-math-agents/pull/85429) |

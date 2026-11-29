@@ -43,7 +43,7 @@ open-ended questions behind them (determine the exact value, find the asymptotic
 | Problem | Posed by | Result | Status | Submission |
 |---|---|---|---|---|
 | [`oeis-a332843`](proofs/oeis-a332843.lean): sums of three decimal substrings | Angelini and Duff, OEIS A332843 | Proof | **Accepted and merged, 29 Nov 2026** ([file in the project](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/oeis-a332843.lean)) | [#69645](https://github.com/lefttosolve2/open-math-agents/pull/69645) |
-| [`oeis-a332956`](proofs/oeis-a332956.lean): symmetrical Zumkeller numbers | Ianakiev, OEIS A332956 | Disproof by counterexample | Awaiting | [#73358](https://github.com/lefttosolve2/open-math-agents/pull/73358) |
+| [`oeis-a332956`](proofs/oeis-a332956.lean): symmetrical Zumkeller numbers | Ianakiev, OEIS A332956 | Disproof by counterexample | **Accepted and merged, 29 Nov 2026** ([file in the project](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/oeis-a332956.lean)) | [#73358](https://github.com/lefttosolve2/open-math-agents/pull/73358) |
 | [`oeis-a157616`](proofs/oeis-a157616.lean): longest alternating walk on an n x n board | David Wilson, OEIS A157616 | Proof | Awaiting | [#77397](https://github.com/lefttosolve2/open-math-agents/pull/77397) |
 | [`oeis-a209554`](proofs/oeis-a209554.lean): binary distance property S_k | Shevelev (2012), OEIS A209554 | Proof | Awaiting | [#76908](https://github.com/lefttosolve2/open-math-agents/pull/76908) |
 | [`oeis-a177960`](proofs/oeis-a177960.lean): Pascal's triangle mod 2 against m-nomial triangles | Shevelev (2010), OEIS A177960 | Proof | Awaiting | [#74470](https://github.com/lefttosolve2/open-math-agents/pull/74470) |

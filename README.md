@@ -14,6 +14,17 @@ A submission is checked by the project only after the formal statement it refers
 there. "Awaiting" below means: accepted by the checker locally, pull request open, waiting for the
 statement to be merged and for the project's own check.
 
+## Erdős problems
+
+The project states each of these problems as the list of bounds recorded on its page at
+[erdosproblems.com](https://www.erdosproblems.com). The files below prove those formal statements. The
+open-ended questions behind them (determine the exact value, find the asymptotic) remain open.
+
+| Problem | What the formal statement asserts | Result | Status | Submission |
+|---|---|---|---|---|
+| [`erdos-1188`](proofs/erdos-1188.lean): Erdős Problem 1188, counting minimal covering systems | For `F(x)`, the number of minimal covering systems with distinct moduli at most `x`: `F(x)` tends to infinity, `F(x) >= exp((log x)^(3 - eps))` for large `x`, and `F(x) <= exp(C x log x)` | Proof | Awaiting; first submission for this problem | [#80679](https://github.com/lefttosolve2/open-math-agents/pull/80679) |
+| [`erdos-112`](proofs/erdos-112.lean): Erdős Problem 112, directed Ramsey numbers (Erdős and Rado) | For `k(n,m)`, the least `k` such that every directed graph on `k` vertices has `n` independent vertices or a transitive tournament on `m` vertices: it is well defined, `(2n-3) k(n,m) <= 2^(m-1) (n-1)^m + n - 2` (Erdős and Rado, 1967), and `k(n,3) <= n^2` (Larson and Mitchell, 1997) | Proof | Awaiting; another participant submitted a proof five minutes earlier | [#80356](https://github.com/lefttosolve2/open-math-agents/pull/80356) |
+
 ## Conjectures and open questions with no recorded proof
 
 | Problem | Posed by | Result | Status | Submission |

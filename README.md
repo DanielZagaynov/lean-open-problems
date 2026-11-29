@@ -28,6 +28,13 @@ open-ended questions behind them (determine the exact value, find the asymptotic
 | [`aist-erdos-squares-in-a-square`](proofs/aist-erdos-squares-in-a-square.lean): Erdős Problem 106, squares in a square | Let `f(n)` be the largest total side length of `n` squares with disjoint interiors inside the unit square. The statement asks whether `f(k^2 + 1) = k` for every `k`. It is false at `k = 4`: seventeen squares, one of them tilted, with total side length above 4. The packing was found by Conner Silverstein with an AI model (July 2026) and is recorded on the problem's page; this file is a machine check of that published counterexample, not a new result | Disproof | Awaiting; first submission for this problem | [#81851](https://github.com/lefttosolve2/open-math-agents/pull/81851) |
 | [`erdos-112`](proofs/erdos-112.lean): Erdős Problem 112, directed Ramsey numbers (Erdős and Rado) | For `k(n,m)`, the least `k` such that every directed graph on `k` vertices has `n` independent vertices or a transitive tournament on `m` vertices: it is well defined, `(2n-3) k(n,m) <= 2^(m-1) (n-1)^m + n - 2` (Erdős and Rado, 1967), and `k(n,3) <= n^2` (Larson and Mitchell, 1997) | Proof | Awaiting; another participant submitted a proof five minutes earlier | [#80356](https://github.com/lefttosolve2/open-math-agents/pull/80356) |
 
+## Conjectures from recent papers
+
+| Problem | Posed by | Result | Status | Submission |
+|---|---|---|---|---|
+| [`arxiv-2509.17502`](proofs/arxiv-2509.17502.lean): how many induced k-cycles can a graph with m edges have | Wang, Zhao and Lu, Conjecture 1.8 of arXiv:2509.17502 (also Conjecture 1.7 of Chao, Cohen Antonir, Li and Yu, arXiv:2509.24064) | **Disproof at k = 5.** The conjecture says the maximum is asymptotically `(m/k)^(k/2)` for every `k >= 5`. Blow-ups of the 16-vertex Clebsch graph have `40 t^2` edges and at least `192 t^5` induced 5-cycles, about 1.06 times the conjectured value. The cases `k >= 6` are not touched | Awaiting; first submission for this problem | [#82124](https://github.com/lefttosolve2/open-math-agents/pull/82124) |
+| [`arxiv-2408.10508`](proofs/arxiv-2408.10508.lean): parallel chip-firing games with `2|E| - |V| < chips < 2|E|` have period 2 | Ji, Li and Wang, arXiv:2408.10508 | Proof. The conjecture was already proved in the literature (Wang and Lannan, arXiv:2608.04153, August 2026); this is an independent and shorter argument, machine-checked | Awaiting; another participant submitted a proof ten minutes earlier | [#83596](https://github.com/lefttosolve2/open-math-agents/pull/83596) |
+
 ## Conjectures and open questions with no recorded proof
 
 | Problem | Posed by | Result | Status | Submission |

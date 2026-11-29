@@ -95,8 +95,8 @@ formalizes. "Pending" means the prover's report has not arrived yet.
 | [`mo-196083`](proofs/mo-196083.lean): Existence of r-stable assignments of buyers to goods | Disproof | Open question or conjecture, settled | Awaiting | [#116862](https://github.com/lefttosolve2/open-math-agents/pull/116862) |
 | [`mo-198162`](proofs/mo-198162.lean) | Proof | Known or minor result (formalization) | Awaiting | [#88407](https://github.com/lefttosolve2/open-math-agents/pull/88407) |
 | [`mo-250356`](proofs/mo-250356.lean) | Disproof | Open question or conjecture, settled | Awaiting | [#88813](https://github.com/lefttosolve2/open-math-agents/pull/88813) |
-| [`mo-270352`](proofs/mo-270352.lean): A Sylvester-Gallai theorem for graphs of polynomials of degree at most d | Proof | Classification pending | Awaiting | [#116419](https://github.com/lefttosolve2/open-math-agents/pull/116419) |
-| [`mo-286042`](proofs/mo-286042.lean): Stationary distribution of mixture of Markov Chain with complete Markov Chain | Proof | Classification pending | Awaiting | [#116016](https://github.com/lefttosolve2/open-math-agents/pull/116016) |
+| [`mo-270352`](proofs/mo-270352.lean): A Sylvester-Gallai theorem for graphs of polynomials of degree at most d | Proof | Open question or conjecture, settled | Awaiting | [#116419](https://github.com/lefttosolve2/open-math-agents/pull/116419) |
+| [`mo-286042`](proofs/mo-286042.lean): Stationary distribution of mixture of Markov Chain with complete Markov Chain | Proof | Open question or conjecture, settled | Awaiting | [#116016](https://github.com/lefttosolve2/open-math-agents/pull/116016) |
 | [`mo-2897`](proofs/mo-2897.lean): Constant Heisenberg overlap in dimension two | Proof | Known or minor result (formalization) | Awaiting | [#87269](https://github.com/lefttosolve2/open-math-agents/pull/87269) |
 | [`mo-307693`](proofs/mo-307693.lean): When is Ind(C) small? | Proof | Known or minor result (formalization) | Awaiting | [#116929](https://github.com/lefttosolve2/open-math-agents/pull/116929) |
 | [`mo-336103`](proofs/mo-336103.lean): The invariant `t(G)` for the symmetric group `S_3` | Proof | Known or minor result (formalization) | Awaiting | [#87363](https://github.com/lefttosolve2/open-math-agents/pull/87363) |
@@ -107,7 +107,7 @@ formalizes. "Pending" means the prover's report has not arrived yet.
 | [`mo-358282`](proofs/mo-358282.lean): MO 358282: intersection of principal ideals | Disproof | Known or minor result (formalization) | **Accepted and merged, 29 Nov 2026** ([file in the project](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-358282.lean)) | [#85753](https://github.com/lefttosolve2/open-math-agents/pull/85753) |
 | [`mo-365706`](proofs/mo-365706.lean): Perfect matching in hypergraphs: tripartite, regular and unbalanced | Proof | Open question or conjecture, settled | Awaiting | [#116366](https://github.com/lefttosolve2/open-math-agents/pull/116366) |
 | [`mo-365831`](proofs/mo-365831.lean): Transcendence and Mahler's method | Proof | Known or minor result (formalization) | Awaiting | [#87854](https://github.com/lefttosolve2/open-math-agents/pull/87854) |
-| [`mo-384700`](proofs/mo-384700.lean): Young–Fibonacci version of Nekrasov–Okounkov | Proof | Classification pending | Awaiting | [#116831](https://github.com/lefttosolve2/open-math-agents/pull/116831) |
+| [`mo-384700`](proofs/mo-384700.lean): Young–Fibonacci version of Nekrasov–Okounkov | Proof | Open question or conjecture, settled | Awaiting | [#116831](https://github.com/lefttosolve2/open-math-agents/pull/116831) |
 | [`mo-391406`](proofs/mo-391406.lean): Inverse of the "codimension matrix" of a polytope | Proof | Known or minor result (formalization) | Awaiting | [#88393](https://github.com/lefttosolve2/open-math-agents/pull/88393) |
 | [`mo-398113`](proofs/mo-398113.lean): A generalization of the Casas-Alvero conjecture (MathOverflow 398113) | Disproof | Open question or conjecture, settled | Awaiting | [#87625](https://github.com/lefttosolve2/open-math-agents/pull/87625) |
 | [`mo-409374`](proofs/mo-409374.lean): The advantage in an independent binomial coin contest | Proof | Open question or conjecture, settled | Awaiting | [#87669](https://github.com/lefttosolve2/open-math-agents/pull/87669) |
@@ -145,7 +145,11 @@ formalizes. "Pending" means the prover's report has not arrived yet.
 | [`oeis-a381228`](proofs/oeis-a381228.lean): OEIS A381228: first row of A381227 containing n | Proof | Open question or conjecture, settled | Awaiting | [#88701](https://github.com/lefttosolve2/open-math-agents/pull/88701) |
 | [`oeis-a382438`](proofs/oeis-a382438.lean): OEIS A382438: non-prime-powers k all of whose rad-k residues have radical dividing k | Proof | Open question or conjecture, settled | Awaiting | [#89153](https://github.com/lefttosolve2/open-math-agents/pull/89153) |
 | [`oeis-a382815`](proofs/oeis-a382815.lean): OEIS A382815: records of /sin(k)^k/ | Proof | Open question or conjecture, settled | Awaiting | [#84849](https://github.com/lefttosolve2/open-math-agents/pull/84849) |
-| [`mo-187168`](proofs/mo-187168.lean): Does every commutative $*$-algebra of operators on a prehilbert space have a character? | Disproof | Classification pending | Awaiting | [#117414](https://github.com/lefttosolve2/open-math-agents/pull/117414) |
+| [`mo-187168`](proofs/mo-187168.lean): Does every commutative $*$-algebra of operators on a prehilbert space have a character? | Disproof | Open question or conjecture, settled | Awaiting | [#117414](https://github.com/lefttosolve2/open-math-agents/pull/117414) |
+| [`mo-353659`](proofs/mo-353659.lean): A constant term inequality for products of directional derivatives | Disproof | Classification pending | Awaiting | [#117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) |
+| [`mo-450692`](proofs/mo-450692.lean): Exponential map for the conjugation semidirect product of SL(2, ℂ) | Proof | Classification pending | Awaiting | [#118088](https://github.com/lefttosolve2/open-math-agents/pull/118088) |
+| [`mo-504642`](proofs/mo-504642.lean) | Proof | Open question or conjecture, settled | Awaiting | [#117850](https://github.com/lefttosolve2/open-math-agents/pull/117850) |
+| [`oeis-a329455`](proofs/oeis-a329455.lean): OEIS A329455: exactly three primes among the pairwise sums of five consecutive terms | Proof | Open question or conjecture, settled | Awaiting | [#117889](https://github.com/lefttosolve2/open-math-agents/pull/117889) |
 
 ## A few of them in more detail
 

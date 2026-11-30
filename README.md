@@ -186,8 +186,9 @@ formalizes. "Pending" means the prover's report has not arrived yet.
 | [`mo-187588`](proofs/mo-187588.lean) | Proof | Known or minor result (formalization) | Awaiting | [#125372](https://github.com/lefttosolve2/open-math-agents/pull/125372) |
 | [`mo-204613`](proofs/mo-204613.lean): The scalar `c x c = n_x c` for a Young symmetrizer | Proof | Open question or conjecture, settled | Awaiting | [#125032](https://github.com/lefttosolve2/open-math-agents/pull/125032) |
 | [`mo-370111`](proofs/mo-370111.lean): Perimeter points in triangle | Proof | Open question or conjecture, settled | Awaiting | [#126050](https://github.com/lefttosolve2/open-math-agents/pull/126050) |
-| [`mo-448562`](proofs/mo-448562.lean): MathOverflow 448562: $f(x)\equiv 0\pmod p$ has a solution if and only if the Artin symbol $\sigma_p$ fix some root of $f$? | Disproof | Classification pending | Awaiting | [#127073](https://github.com/lefttosolve2/open-math-agents/pull/127073) |
-| [`oeis-a327035`](proofs/oeis-a327035.lean): OEIS A327035 | Proof | Classification pending | Awaiting | [#126489](https://github.com/lefttosolve2/open-math-agents/pull/126489) |
+| [`mo-448562`](proofs/mo-448562.lean): MathOverflow 448562: $f(x)\equiv 0\pmod p$ has a solution if and only if the Artin symbol $\sigma_p$ fix some root of $f$? | Disproof | Known or minor result (formalization) | Awaiting | [#127073](https://github.com/lefttosolve2/open-math-agents/pull/127073) |
+| [`oeis-a327035`](proofs/oeis-a327035.lean): OEIS A327035 | Proof | Known or minor result (formalization) | Awaiting | [#126489](https://github.com/lefttosolve2/open-math-agents/pull/126489) |
+| [`oeis-a193138`](proofs/oeis-a193138.lean): OEIS A193138 | Proof | Known or minor result (formalization) | Awaiting | [#127287](https://github.com/lefttosolve2/open-math-agents/pull/127287) |
 
 ## A few of them in more detail
 
